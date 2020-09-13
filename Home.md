@@ -95,7 +95,3 @@ In the inspector, there are some variables you can edit.
 > **Min Ortho Size** : Minimum camera size of view on orthographic mode.
 
 > **Max Ortho Size** : Maximum camera size of view on orthographic mode.
-
-
-
-# Build
