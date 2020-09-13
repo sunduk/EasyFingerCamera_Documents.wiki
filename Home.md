@@ -37,6 +37,11 @@ The _EFCPivot_ game object is the main object of this system. It contains main f
 When you try to drag your mouse button(or touch on a mobile platform), the transform of _EFCPivot_ would move instead of the _MainCamera_ object directly.
 This is very useful in third-person camera systems.
 
+
+![efc_main_scripts](https://user-images.githubusercontent.com/438767/93008137-6079da80-f5ac-11ea-9b6f-c3528a11c066.png)
+
+There are three main scripts on this system.
+
 Let's hop into each feature.
 
 
