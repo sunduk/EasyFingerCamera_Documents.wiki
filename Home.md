@@ -65,5 +65,32 @@ In the inspector, there are some variables you can edit.
 
 
 # Zoom
+![efc_zoom_hierarchy](https://user-images.githubusercontent.com/438767/93008139-61ab0780-f5ac-11ea-867a-7596b2bac5dd.png)
+
+> **Target Camera** : The target camera to zoom.
+
+> **Hidden Zoom Target** : A hidden transform object for the zoom system. If you select the zoom type is _Position_, this would be used to move the _TargetCamera_ object.
+
+> **IsSmooth** : Smooth zoom.
+
+> **Zoom Speed** : The speed of the zoom in perspective mode.
+
+> **Orth Zoom Speed** : The speed of the zoom in orthographic mode.
+
+> **Zoom Type** : You can choose between _Fov_ and _Position_.
+
+> **Min Fov** : Minimum field of view on perspective mode.
+
+> **Max Fov** : Maximum field of view on perspective mode.
+
+> **Min Distance** : Minimum distance of view on perspective mode.
+
+> **Max Distance** : Maximum field of view on perspective mode.
+
+> **Min Ortho Size** : Minimum camera size of view on orthographic mode.
+
+> **Max Ortho Size** : Maximum camera size of view on orthographic mode.
+
+
 
 # Build
